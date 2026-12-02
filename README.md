@@ -17,7 +17,7 @@ This repository contains four end-to-end machine learning projects completed for
 2. Install the dependencies:
 
    ```bash
-   pip install -r requirements.txt
+   pip install -r notebook-requirements.txt
    ```
 
 3. Launch Jupyter:
