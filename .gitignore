@@ -1,0 +1,17 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local datasets and outputs
+housing.csv
+telco_churn.csv
+sentiment_reviews.csv
+*.joblib
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
