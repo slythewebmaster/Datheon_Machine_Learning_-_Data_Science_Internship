@@ -34,7 +34,7 @@ The notebooks use the supplied datasets. For a portable clone of this repository
 
 | Task | Expected file | Required columns / source |
 | --- | --- | --- |
-| 1 | None | Uses scikit-learn's built-in Iris dataset. |
+| 1 | `iris.csv` | Supplied Iris data with the four measurement columns and `species`; falls back to scikit-learn's built-in dataset if absent. |
 | 2 | `housing.csv` | California housing data, including `median_house_value` and `ocean_proximity`. |
 | 3 | `telco_churn.csv` | Telco churn data, including `customerID`, `TotalCharges`, and `Churn`. |
 | 4 | `sentiment_reviews.csv` | Review data containing `review_text` and `sentiment`. |
@@ -48,14 +48,3 @@ The provided CSV files are intentionally ignored by Git so locally supplied data
 - XGBoost
 - NLTK
 - Jupyter Notebook
-
-## Submission Checklist
-
-- [x] Task 1 completed
-- [x] Task 2 completed
-- [x] Task 3 completed
-- [x] Task 4 completed
-- [ ] Create a **public** GitHub repository named `Datheon_Machine_Learning_&_Data_Science_Internship`
-- [ ] Push this repository to GitHub
-- [ ] Paste the public repository URL into the Datheon submission form
-

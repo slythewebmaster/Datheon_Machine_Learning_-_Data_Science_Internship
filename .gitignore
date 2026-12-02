@@ -9,6 +9,7 @@ venv/
 housing.csv
 telco_churn.csv
 sentiment_reviews.csv
+iris.csv
 *.joblib
 *.pkl
 
